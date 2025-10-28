@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Bitcount+Grid+Single:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+html{
+    font-size: 24px;
+}
+
+.newspaper{
+    font-size: 16px;
+    font-family: 'Open Sans', sans-serif;
+    max-width: 800px;
+    margin: 0px auto;
+    border: solid 2px coral;
+    padding: 10px 20px;
+}
+
+.date{
+    text-align: center;
+    font-style: italic;
+}
+
+.name{
+    font-size: 2rem;
+    font-family: 'Times New Roman', serif;
+    text-transform: uppercase;
+    text-align: end;
+    font-family: Atma;
+    color: coral;
+}
+
+.author{
+    text-transform: uppercase;
+    font-weight: bold;
+    text-align: center;
+    margin-top: 40px;
+    color: crimson;
+}
+
+.headline{
+    font-size: 2em;
+    font-weight: bold;
+    text-align: center;
+    color: cornflowerblue;
+}
+
+.sub-headline{
+    font-weight: 100;
+    font-size: 1.5em;
+    font-style: italic;
+    text-align: center;
+}
+
+.text{
+    text-indent: 20px;
+    line-height: 2em;
+    text-align: justify;
+}
+
+.text::first-letter{
+    font-weight: bold;
+    font-size: 2em;
+    color: cornflowerblue;
+}
